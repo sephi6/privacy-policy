@@ -13,7 +13,8 @@
     fr: { path: 'privacy/fr.html', name: 'Français' },
     de: { path: 'privacy/de.html', name: 'Deutsch' },
     zh: { path: 'privacy/zh.html', name: '中文（简体）' },
-    ja: { path: 'privacy/ja.html', name: '日本語' }
+    ja: { path: 'privacy/ja.html', name: '日本語' },
+    pt: { path: 'privacy/pt.html', name: 'Português' }
   };
 
   function detectCode() {

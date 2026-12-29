@@ -378,3 +378,8 @@ main {
   font-size: 0.8125rem;
   color: var(--color-text-muted);
 }
+
+.policy-section + .section-heading,
+section + section > .section-heading {
+  margin-top: 40px;
+}
